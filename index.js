@@ -3,7 +3,7 @@ const app = express();
 app.use(express.json());
 
 // ── Tus datos de Meta ──────────────────────────
-const TOKEN_META = 'EAARqFS0cSB0BRg5dZCEA40w8ZAeRZBNrofUUx1aqZBqCQB';
+const TOKEN_META = 'EAARqFSOcSB0BRmQIkD78b3yn8Pr2k4mUc1AKxwNjTPZCLEidVI0apZC9NH7nUdHxcGDI2gpAjDk8TIUYS8ZCK7IMjDvDdQUXWmZCAZCCrZB7LeBNnsRkWMSpCLdFMrN0sowrKuZCaDnVvT9RGZA2VN4GSzq6wnwnhRcyRQuJYClYHDpGE7chIZClGP8FzEZAqMkiOlbCbmgkeesvgcb5a3jfxZBX7ZBuMAYeFUKbuNOaw8ixtb8KAuQyopfLQMjU0EKRUS9vl5yX4KBhB36ldgacMPWtBQZDZD';
 const PHONE_ID   = '1067217729819531';
 const VERIFICACION = 'mi_clave_secreta_123';
 
